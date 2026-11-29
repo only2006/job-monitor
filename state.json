@@ -90,6 +90,8 @@
     "jobs-1260282",
     "jobs-1260368",
     "jobs-1260463",
+    "jobs-1260582",
+    "jobs-1260615",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -117,7 +119,9 @@
     "remote-1259298",
     "remote-1259737",
     "remote-1260107",
-    "remote-1260215"
+    "remote-1260215",
+    "remote-1260629",
+    "remote-1260685"
   ],
   "jobs": [
     {
@@ -2127,6 +2131,75 @@
       "is_ai_related": true,
       "summary": "大模型训练推理通信加速研发",
       "url": "https://www.v2ex.com/t/1260368"
+    },
+    {
+      "source_id": "jobs-1260615",
+      "title": "阿里云智能-全球战略伙伴部-开发工程师招聘",
+      "company": "阿里云",
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "阿里云开发工程师招聘，JD见链接",
+      "url": "https://www.v2ex.com/t/1260615"
+    },
+    {
+      "source_id": "jobs-1260582",
+      "title": "具身模型算法研究员-世界模型，地点北京",
+      "company": null,
+      "city": "北京",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "多模态大模型",
+        "强化学习",
+        "模仿学习",
+        "世界模型",
+        "具身智能"
+      ],
+      "is_ai_related": true,
+      "summary": "北京具身世界模型算法研究员，多模态与RL",
+      "url": "https://www.v2ex.com/t/1260582"
+    },
+    {
+      "source_id": "remote-1260685",
+      "title": "远程开发招聘（ Java 开发一位+AI 安全两位）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "20K+ RMB",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Spring Cloud",
+        "MySQL",
+        "Redis",
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "is_ai_related": true,
+      "summary": "远程Java后端及AI代码审计工程师",
+      "url": "https://www.v2ex.com/t/1260685"
+    },
+    {
+      "source_id": "remote-1260629",
+      "title": "远程高级安全攻防工程师（管理经验优先）月薪 40-150K",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "40-150K",
+      "skills": [
+        "WAF",
+        "EDR",
+        "HIDS",
+        "CVSS",
+        "DDoS"
+      ],
+      "is_ai_related": false,
+      "summary": "远程高级安全攻防工程师，红队渗透",
+      "url": "https://www.v2ex.com/t/1260629"
     }
   ]
 }
