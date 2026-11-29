@@ -1,6 +1,6 @@
-# 岗位日报 · 2026-11-28
+# 岗位日报 · 2026-11-29
 
-抓取 20 条，结构化 118 条，命中 23 条。
+抓取 20 条，结构化 122 条，命中 24 条。
 
 | # | 标题 | 城市 | 远程 | 薪资 | 技能 |
 |---|---|---|---|---|---|
@@ -27,6 +27,7 @@
 | 21 | [招 Agent 研发岗。](https://www.v2ex.com/t/1259535) | 深圳 |  | - | Agent、LLM、工具调用、流程编排 |
 | 22 | [[深圳][MoeGo] 技术 / 产品 / 设计 / 财务社招内](https://www.v2ex.com/t/1259525) | 深圳 |  | - | Agent、LLM、Go、Java |
 | 23 | [全栈工程师](https://www.v2ex.com/t/1259298) | - | 是 | 30K–45K | Next.js、React、TypeScript、Node.js |
+| 24 | [远程开发招聘（ Java 开发一位+AI 安全两位）](https://www.v2ex.com/t/1260685) | - | 是 | 20K+ RMB | Java、Spring Boot、Spring Cloud、MySQL |
 
 ## 一句话概括
 
@@ -53,3 +54,4 @@
 - **招 Agent 研发岗。**：Agent研发，需落地经验，Base深圳/北京
 - **[深圳][MoeGo] 技术 / 产品 / 设计**：MoeGo深圳多岗位，含AI Agent开发，15薪
 - **全栈工程师**：远程全栈，做虚拟卡与 AI Agent 支付产品
+- **远程开发招聘（ Java 开发一位+AI 安全两**：远程Java后端及AI代码审计工程师
