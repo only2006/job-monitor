@@ -92,6 +92,8 @@
     "jobs-1260463",
     "jobs-1260582",
     "jobs-1260615",
+    "jobs-1260696",
+    "jobs-1260725",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -2200,6 +2202,38 @@
       "is_ai_related": false,
       "summary": "远程高级安全攻防工程师，红队渗透",
       "url": "https://www.v2ex.com/t/1260629"
+    },
+    {
+      "source_id": "jobs-1260725",
+      "title": "[深圳 11.29 岗位更新] SHEIN 内推：广告/搜推算法/多模态/后端/大数据， 30-90K",
+      "company": "SHEIN",
+      "city": "深圳",
+      "remote": false,
+      "salary": "30-90K",
+      "skills": [
+        "C++",
+        "Hadoop"
+      ],
+      "is_ai_related": true,
+      "summary": "SHEIN深圳内推26个技术岗，含算法后端大数据",
+      "url": "https://www.v2ex.com/t/1260725"
+    },
+    {
+      "source_id": "jobs-1260696",
+      "title": "New Opportunities：C++、区块链开发（跨链）、链上数据开发、服务端开发、EVM 交易路由开发、CBO/CMO/做市与对冲、合规/产品/运营/商务/BD。",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "C++",
+        "区块链",
+        "EVM",
+        "Linux"
+      ],
+      "is_ai_related": true,
+      "summary": "Quant/Fintech远程全职，含C++与AI Lab岗位",
+      "url": "https://www.v2ex.com/t/1260696"
     }
   ]
 }

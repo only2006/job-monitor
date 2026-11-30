@@ -1,6 +1,6 @@
-# 岗位日报 · 2026-11-29
+# 岗位日报 · 2026-11-30
 
-抓取 20 条，结构化 122 条，命中 24 条。
+抓取 20 条，结构化 124 条，命中 26 条。
 
 | # | 标题 | 城市 | 远程 | 薪资 | 技能 |
 |---|---|---|---|---|---|
@@ -28,6 +28,8 @@
 | 22 | [[深圳][MoeGo] 技术 / 产品 / 设计 / 财务社招内](https://www.v2ex.com/t/1259525) | 深圳 |  | - | Agent、LLM、Go、Java |
 | 23 | [全栈工程师](https://www.v2ex.com/t/1259298) | - | 是 | 30K–45K | Next.js、React、TypeScript、Node.js |
 | 24 | [远程开发招聘（ Java 开发一位+AI 安全两位）](https://www.v2ex.com/t/1260685) | - | 是 | 20K+ RMB | Java、Spring Boot、Spring Cloud、MySQL |
+| 25 | [[深圳 11.29 岗位更新] SHEIN 内推：广告/搜推算法](https://www.v2ex.com/t/1260725) | 深圳 |  | 30-90K | C++、Hadoop |
+| 26 | [New Opportunities：C++、区块链开发（跨链）、](https://www.v2ex.com/t/1260696) | - | 是 | - | C++、区块链、EVM、Linux |
 
 ## 一句话概括
 
@@ -55,3 +57,5 @@
 - **[深圳][MoeGo] 技术 / 产品 / 设计**：MoeGo深圳多岗位，含AI Agent开发，15薪
 - **全栈工程师**：远程全栈，做虚拟卡与 AI Agent 支付产品
 - **远程开发招聘（ Java 开发一位+AI 安全两**：远程Java后端及AI代码审计工程师
+- **[深圳 11.29 岗位更新] SHEIN 内推**：SHEIN深圳内推26个技术岗，含算法后端大数据
+- **New Opportunities：C++、区块**：Quant/Fintech远程全职，含C++与AI Lab岗位
