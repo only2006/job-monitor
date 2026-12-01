@@ -94,6 +94,15 @@
     "jobs-1260615",
     "jobs-1260696",
     "jobs-1260725",
+    "jobs-1260924",
+    "jobs-1260945",
+    "jobs-1260974",
+    "jobs-1261098",
+    "jobs-1261231",
+    "jobs-1261240",
+    "jobs-1261273",
+    "jobs-1261300",
+    "jobs-1261349",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -123,7 +132,8 @@
     "remote-1260107",
     "remote-1260215",
     "remote-1260629",
-    "remote-1260685"
+    "remote-1260685",
+    "remote-1261082"
   ],
   "jobs": [
     {
@@ -2234,6 +2244,166 @@
       "is_ai_related": true,
       "summary": "Quant/Fintech远程全职，含C++与AI Lab岗位",
       "url": "https://www.v2ex.com/t/1260696"
+    },
+    {
+      "source_id": "jobs-1261349",
+      "title": "后端开发工程师（账号体系与账号安全方向）/ 做市系统后端开发工程师",
+      "company": null,
+      "city": "深圳",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "Go",
+        "Redis",
+        "Kafka",
+        "微服务",
+        "JWT",
+        "OAuth 2.0",
+        "OIDC"
+      ],
+      "is_ai_related": false,
+      "summary": "Web3做市赛道后端，深圳后迁香港",
+      "url": "https://www.v2ex.com/t/1261349"
+    },
+    {
+      "source_id": "jobs-1261300",
+      "title": "战略投资经理",
+      "company": null,
+      "city": "深圳",
+      "remote": false,
+      "salary": "18000-25000元/月",
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "硬科技领域股权投资与项目管理",
+      "url": "https://www.v2ex.com/t/1261300"
+    },
+    {
+      "source_id": "jobs-1261273",
+      "title": "资深 Golang 开发工程师[偏后端全栈]",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "$15-$25/小时",
+      "skills": [
+        "Go",
+        "gRPC",
+        "MySQL",
+        "PostgreSQL",
+        "Redis",
+        "Docker",
+        "K8s",
+        "React"
+      ],
+      "is_ai_related": false,
+      "summary": "远程Golang后端全栈，时薪制",
+      "url": "https://www.v2ex.com/t/1261273"
+    },
+    {
+      "source_id": "jobs-1261240",
+      "title": "年末找工作的人多吗，12 月和 1 月的 hc 是不是会大幅缩减啊",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "非招聘帖，讨论HC缩减",
+      "url": "https://www.v2ex.com/t/1261240"
+    },
+    {
+      "source_id": "jobs-1261231",
+      "title": "招聘 seo 远程",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "SEO",
+        "CMS"
+      ],
+      "is_ai_related": false,
+      "summary": "远程SEO优化，站内外推广",
+      "url": "https://www.v2ex.com/t/1261231"
+    },
+    {
+      "source_id": "jobs-1261098",
+      "title": "资深 Agent 工程师 / 全栈工程师",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "18-35K",
+      "skills": [
+        "LLM",
+        "Agent",
+        "工具调用",
+        "API",
+        "数据建模"
+      ],
+      "is_ai_related": true,
+      "summary": "AI伴侣产品Agent与全栈开发，纯远程",
+      "url": "https://www.v2ex.com/t/1261098"
+    },
+    {
+      "source_id": "jobs-1260974",
+      "title": "渣打银行 广州 & 天津 62 个在招岗位",
+      "company": "渣打银行",
+      "city": "广州",
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "渣打银行社招多岗位，广州天津",
+      "url": "https://www.v2ex.com/t/1260974"
+    },
+    {
+      "source_id": "jobs-1260945",
+      "title": "之江实验室 大模型/搜索/数据平台 工程师",
+      "company": "之江实验室",
+      "city": "杭州",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "大模型训练",
+        "强化学习",
+        "RLHF",
+        "检索系统",
+        "多模态",
+        "OCR",
+        "深度学习框架"
+      ],
+      "is_ai_related": true,
+      "summary": "科学数据与大模型研发，校招社招博后",
+      "url": "https://www.v2ex.com/t/1260945"
+    },
+    {
+      "source_id": "jobs-1260924",
+      "title": "Kimi AI | Design Engineer 全职",
+      "company": "Kimi AI",
+      "city": "北京",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "Figma"
+      ],
+      "is_ai_related": true,
+      "summary": "AI Agent产品设计工程师，北京上海",
+      "url": "https://www.v2ex.com/t/1260924"
+    },
+    {
+      "source_id": "remote-1261082",
+      "title": "[全职远程]Senior Java Engineer (Spring Boot + React)，该岗位直接参与德国团队，要求英语口语流利。",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "React"
+      ],
+      "is_ai_related": false,
+      "summary": "远程Java后端工程师，服务德国客户",
+      "url": "https://www.v2ex.com/t/1261082"
     }
   ]
 }
