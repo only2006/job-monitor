@@ -1,6 +1,6 @@
-# 岗位日报 · 2026-12-01
+# 岗位日报 · 2026-12-02
 
-抓取 20 条，结构化 134 条，命中 27 条。
+抓取 20 条，结构化 143 条，命中 29 条。
 
 | # | 标题 | 城市 | 远程 | 薪资 | 技能 |
 |---|---|---|---|---|---|
@@ -31,6 +31,8 @@
 | 25 | [[深圳 11.29 岗位更新] SHEIN 内推：广告/搜推算法](https://www.v2ex.com/t/1260725) | 深圳 |  | 30-90K | C++、Hadoop |
 | 26 | [New Opportunities：C++、区块链开发（跨链）、](https://www.v2ex.com/t/1260696) | - | 是 | - | C++、区块链、EVM、Linux |
 | 27 | [资深 Agent 工程师 / 全栈工程师](https://www.v2ex.com/t/1261098) | - | 是 | 18-35K | LLM、Agent、工具调用、API |
+| 28 | [招聘：资深安全工程师（Remote）](https://www.v2ex.com/t/1261609) | - | 是 | - | AWS、GCP、Linux、Kubernetes |
+| 29 | [<远程>Flutter 高级研发工程师](https://www.v2ex.com/t/1261373) | - | 是 | - | Flutter、Dart、Riverpod、Bloc |
 
 ## 一句话概括
 
@@ -61,3 +63,5 @@
 - **[深圳 11.29 岗位更新] SHEIN 内推**：SHEIN深圳内推26个技术岗，含算法后端大数据
 - **New Opportunities：C++、区块**：Quant/Fintech远程全职，含C++与AI Lab岗位
 - **资深 Agent 工程师 / 全栈工程师**：AI伴侣产品Agent与全栈开发，纯远程
+- **招聘：资深安全工程师（Remote）**：远程资深安全工程师，含 AI Agent 安全
+- **<远程>Flutter 高级研发工程师**：远程 Flutter 高级工程师，AI 驱动开发
