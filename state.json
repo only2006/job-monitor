@@ -109,6 +109,15 @@
     "jobs-1261609",
     "jobs-1261616",
     "jobs-1261642",
+    "jobs-1261865",
+    "jobs-1261896",
+    "jobs-1261930",
+    "jobs-1261938",
+    "jobs-1261963",
+    "jobs-1262001",
+    "jobs-1262005",
+    "jobs-1262016",
+    "jobs-1262025",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -2564,6 +2573,137 @@
       "is_ai_related": false,
       "summary": "全职远程资深Golang后端全栈，时薪15-25美元",
       "url": "https://www.v2ex.com/t/1261273"
+    },
+    {
+      "source_id": "jobs-1262025",
+      "title": "区块链交易所后端开发工程师",
+      "company": "UE 科技",
+      "city": null,
+      "remote": true,
+      "salary": "20k-50k RMB/月",
+      "skills": [
+        "Go",
+        "Java",
+        "Rust",
+        "MySQL",
+        "Redis",
+        "Kafka",
+        "RocketMQ",
+        "区块链"
+      ],
+      "is_ai_related": false,
+      "summary": "全远程区块链交易所后端开发，Go/Java/Rust",
+      "url": "https://www.v2ex.com/t/1262025"
+    },
+    {
+      "source_id": "jobs-1262016",
+      "title": "游戏策划",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": "15~25K",
+      "skills": [
+        "Prompt"
+      ],
+      "is_ai_related": true,
+      "summary": "AI互动游戏玩法与AI角色剧情设计",
+      "url": "https://www.v2ex.com/t/1262016"
+    },
+    {
+      "source_id": "jobs-1262005",
+      "title": "后端技术负责人 (API Platform)",
+      "company": "AIsa",
+      "city": null,
+      "remote": true,
+      "salary": "35K-65K 13薪",
+      "skills": [
+        "API"
+      ],
+      "is_ai_related": true,
+      "summary": "远程后端技术负责人，AI Agent支付平台",
+      "url": "https://www.v2ex.com/t/1262005"
+    },
+    {
+      "source_id": "jobs-1262001",
+      "title": "大模型聚合业务负责人、AI Agent 支付与金融基础设施负责人",
+      "company": "AIsa",
+      "city": null,
+      "remote": true,
+      "salary": "30k-50k",
+      "skills": [
+        "大模型"
+      ],
+      "is_ai_related": true,
+      "summary": "远程大模型平台运营与AI Agent支付负责人",
+      "url": "https://www.v2ex.com/t/1262001"
+    },
+    {
+      "source_id": "jobs-1261963",
+      "title": "有参加过兴业数金 ai 面试的大佬吗？",
+      "company": "兴业数金",
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "询问兴业数金后端AI面试经验",
+      "url": "https://www.v2ex.com/t/1261963"
+    },
+    {
+      "source_id": "jobs-1261938",
+      "title": "IT 软件开发工程师",
+      "company": "株式会社 GSD",
+      "city": "东京",
+      "remote": false,
+      "salary": "300–1",
+      "skills": [
+        "Java",
+        ".NET",
+        "PHP",
+        "C++",
+        "Python"
+      ],
+      "is_ai_related": false,
+      "summary": "东京对日软件开发，日语N2起",
+      "url": "https://www.v2ex.com/t/1261938"
+    },
+    {
+      "source_id": "jobs-1261930",
+      "title": "技术负责人",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "陪玩交易平台技术负责人，从零搭架构",
+      "url": "https://www.v2ex.com/t/1261930"
+    },
+    {
+      "source_id": "jobs-1261896",
+      "title": "海外用户增长负责人、海外市场运营负责人",
+      "company": "香港公司",
+      "city": "深圳",
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "ASO"
+      ],
+      "is_ai_related": false,
+      "summary": "远程为主海外APP增长与市场运营",
+      "url": "https://www.v2ex.com/t/1261896"
+    },
+    {
+      "source_id": "jobs-1261865",
+      "title": "社招 HC 充足",
+      "company": "阿里控股",
+      "city": "杭州",
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": true,
+      "summary": "阿里控股内推AI数据搜索大模型安全12岗",
+      "url": "https://www.v2ex.com/t/1261865"
     }
   ]
 }
