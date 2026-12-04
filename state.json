@@ -118,6 +118,11 @@
     "jobs-1262005",
     "jobs-1262016",
     "jobs-1262025",
+    "jobs-1262081",
+    "jobs-1262120",
+    "jobs-1262168",
+    "jobs-1262177",
+    "jobs-1262230",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -151,7 +156,10 @@
     "remote-1261082",
     "remote-1261273",
     "remote-1261373",
-    "remote-1261494"
+    "remote-1261494",
+    "remote-1262001",
+    "remote-1262005",
+    "remote-1262025"
   ],
   "jobs": [
     {
@@ -2704,6 +2712,139 @@
       "is_ai_related": true,
       "summary": "阿里控股内推AI数据搜索大模型安全12岗",
       "url": "https://www.v2ex.com/t/1261865"
+    },
+    {
+      "source_id": "jobs-1262230",
+      "title": "高级 Web 前端工程师",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "20K–24K/月",
+      "skills": [
+        "H5",
+        "Web App",
+        "Plyr",
+        "hls.js",
+        "Monorepo",
+        "RESTful",
+        "CDN"
+      ],
+      "is_ai_related": false,
+      "summary": "远程高级Web前端，负责H5视频页面与播放器",
+      "url": "https://www.v2ex.com/t/1262230"
+    },
+    {
+      "source_id": "jobs-1262177",
+      "title": "代码评测合作者",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "300-1000/题",
+      "skills": [
+        "Code Review"
+      ],
+      "is_ai_related": false,
+      "summary": "远程兼职代码评测，按题计酬周结",
+      "url": "https://www.v2ex.com/t/1262177"
+    },
+    {
+      "source_id": "jobs-1262168",
+      "title": "Golang 全栈工程师（信息化基建）",
+      "company": "鹰角网络",
+      "city": "上海",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "Golang"
+      ],
+      "is_ai_related": false,
+      "summary": "上海游戏公司招Go全栈，福利优厚",
+      "url": "https://www.v2ex.com/t/1262168"
+    },
+    {
+      "source_id": "jobs-1262120",
+      "title": "海外支付产品高级研发工程师",
+      "company": "字节",
+      "city": "杭州",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "Java",
+        "Python",
+        "Golang",
+        "C++",
+        "PHP",
+        "分布式",
+        "缓存",
+        "消息"
+      ],
+      "is_ai_related": false,
+      "summary": "字节杭州招海外支付高级研发",
+      "url": "https://www.v2ex.com/t/1262120"
+    },
+    {
+      "source_id": "jobs-1262081",
+      "title": "全栈开发[有 Java 经验]",
+      "company": null,
+      "city": "长沙",
+      "remote": false,
+      "salary": "15k左右，年包20左右",
+      "skills": [
+        "Java"
+      ],
+      "is_ai_related": false,
+      "summary": "长沙国企派遣全栈，需Java经验",
+      "url": "https://www.v2ex.com/t/1262081"
+    },
+    {
+      "source_id": "remote-1262025",
+      "title": "区块链交易所后端开发工程师",
+      "company": "UE 科技",
+      "city": null,
+      "remote": true,
+      "salary": "20k-50k RMB/月",
+      "skills": [
+        "Go",
+        "Java",
+        "Rust",
+        "MySQL",
+        "Redis",
+        "Kafka",
+        "RocketMQ"
+      ],
+      "is_ai_related": false,
+      "summary": "全远程区块链交易所后端开发",
+      "url": "https://www.v2ex.com/t/1262025"
+    },
+    {
+      "source_id": "remote-1262005",
+      "title": "后端技术负责人 (API Platform)",
+      "company": "AIsa",
+      "city": null,
+      "remote": true,
+      "salary": "35K-65K 13薪",
+      "skills": [
+        "API"
+      ],
+      "is_ai_related": true,
+      "summary": "远程后端技术负责人，AI Agent支付平台",
+      "url": "https://www.v2ex.com/t/1262005"
+    },
+    {
+      "source_id": "remote-1262001",
+      "title": "大模型聚合业务负责人、AI Agent 支付与金融基础设施负责人",
+      "company": "AIsa",
+      "city": null,
+      "remote": true,
+      "salary": "30k-50k",
+      "skills": [
+        "大模型",
+        "API 网关",
+        "智能路由"
+      ],
+      "is_ai_related": true,
+      "summary": "远程大模型聚合与AI Agent支付负责人",
+      "url": "https://www.v2ex.com/t/1262001"
     }
   ]
 }
