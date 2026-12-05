@@ -123,6 +123,7 @@
     "jobs-1262168",
     "jobs-1262177",
     "jobs-1262230",
+    "jobs-1262280",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -159,7 +160,8 @@
     "remote-1261494",
     "remote-1262001",
     "remote-1262005",
-    "remote-1262025"
+    "remote-1262025",
+    "remote-1262177"
   ],
   "jobs": [
     {
@@ -2845,6 +2847,41 @@
       "is_ai_related": true,
       "summary": "远程大模型聚合与AI Agent支付负责人",
       "url": "https://www.v2ex.com/t/1262001"
+    },
+    {
+      "source_id": "jobs-1262280",
+      "title": "AI Infra 工程师",
+      "company": null,
+      "city": "上海",
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "GPU",
+        "分布式训练",
+        "RL",
+        "多模态",
+        "数据并行",
+        "张量并行",
+        "流水线并行",
+        "Checkpoint"
+      ],
+      "is_ai_related": true,
+      "summary": "百卡GPU集群AI Infra工程师，可远程",
+      "url": "https://www.v2ex.com/t/1262280"
+    },
+    {
+      "source_id": "remote-1262177",
+      "title": "代码评测合作者",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "300-1000/题",
+      "skills": [
+        "Code Review"
+      ],
+      "is_ai_related": false,
+      "summary": "远程兼职代码评测，按题计酬周结",
+      "url": "https://www.v2ex.com/t/1262177"
     }
   ]
 }
