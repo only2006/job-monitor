@@ -124,6 +124,7 @@
     "jobs-1262177",
     "jobs-1262230",
     "jobs-1262280",
+    "jobs-1262493",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -2882,6 +2883,27 @@
       "is_ai_related": false,
       "summary": "远程兼职代码评测，按题计酬周结",
       "url": "https://www.v2ex.com/t/1262177"
+    },
+    {
+      "source_id": "jobs-1262493",
+      "title": "资深音频算法专家",
+      "company": null,
+      "city": "长沙",
+      "remote": false,
+      "salary": "6-8万/月",
+      "skills": [
+        "Beamforming",
+        "DOA",
+        "AEC",
+        "AGC",
+        "VAD",
+        "DSP",
+        "ARM",
+        "CEVA"
+      ],
+      "is_ai_related": true,
+      "summary": "长沙招资深音频算法专家，月薪6-8万",
+      "url": "https://www.v2ex.com/t/1262493"
     }
   ]
 }
