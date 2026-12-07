@@ -125,6 +125,11 @@
     "jobs-1262230",
     "jobs-1262280",
     "jobs-1262493",
+    "jobs-1262523",
+    "jobs-1262556",
+    "jobs-1262579",
+    "jobs-1262644",
+    "jobs-1262681",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -162,7 +167,8 @@
     "remote-1262001",
     "remote-1262005",
     "remote-1262025",
-    "remote-1262177"
+    "remote-1262177",
+    "remote-1262230"
   ],
   "jobs": [
     {
@@ -2904,6 +2910,114 @@
       "is_ai_related": true,
       "summary": "长沙招资深音频算法专家，月薪6-8万",
       "url": "https://www.v2ex.com/t/1262493"
+    },
+    {
+      "source_id": "jobs-1262681",
+      "title": "技术与 AI 岗位招聘｜研发、算法、运维安全、数据及 AI 视频方向",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "Java",
+        "Golang",
+        "Flutter",
+        "Go",
+        "TTS",
+        "Devops",
+        "SEO",
+        "DBA"
+      ],
+      "is_ai_related": true,
+      "summary": "多岗位技术招聘，含AI研发、算法、AI视频方向",
+      "url": "https://www.v2ex.com/t/1262681"
+    },
+    {
+      "source_id": "jobs-1262644",
+      "title": "[内推]20261207 渣打银行 广州 & 天津 | 60 个在招岗位",
+      "company": "渣打银行",
+      "city": "广州",
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "渣打银行广州天津60个社招岗位内推",
+      "url": "https://www.v2ex.com/t/1262644"
+    },
+    {
+      "source_id": "jobs-1262579",
+      "title": "招聘：高级服务端开发工程师，链上数据开发工程师，EVM 交易路由工程师",
+      "company": null,
+      "city": "深圳",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "Go",
+        "EVM",
+        "Solana",
+        "Uniswap",
+        "Solidity",
+        "Foundry",
+        "RPC"
+      ],
+      "is_ai_related": false,
+      "summary": "区块链方向服务端、链上数据、交易路由工程师",
+      "url": "https://www.v2ex.com/t/1262579"
+    },
+    {
+      "source_id": "jobs-1262556",
+      "title": "招聘：AI Lab（C++），C++ 交易系统专家，C++ 低延迟交易系统工程师，做市系统后端工程师 – Golang",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "C++",
+        "Golang",
+        "Linux",
+        "多线程",
+        "网络编程",
+        "Web3"
+      ],
+      "is_ai_related": true,
+      "summary": "AI Lab及交易系统C++/Go工程师，远程",
+      "url": "https://www.v2ex.com/t/1262556"
+    },
+    {
+      "source_id": "jobs-1262523",
+      "title": "[广州 12.6 岗位更新] SHEIN 内推：测试/IT 采购/AI 后台/ Java /AI 安全/数据，20-60K/月",
+      "company": "SHEIN",
+      "city": "广州",
+      "remote": false,
+      "salary": "20-60K/月",
+      "skills": [
+        "Java",
+        "AI Infra",
+        "测试",
+        "数据"
+      ],
+      "is_ai_related": true,
+      "summary": "SHEIN广州技术岗内推，含AI后台与AI安全",
+      "url": "https://www.v2ex.com/t/1262523"
+    },
+    {
+      "source_id": "remote-1262230",
+      "title": "远程全职 高级 Web 前端工程师 20K–24K/月 新媒体运营与宣发（国内&海外） 项目经理 内容运营（新媒体方向） 业务 HRBP",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "20K–24K/月",
+      "skills": [
+        "H5",
+        "Web App",
+        "Plyr",
+        "hls.js",
+        "Monorepo",
+        "RESTful"
+      ],
+      "is_ai_related": false,
+      "summary": "远程高级Web前端，视频内容方向",
+      "url": "https://www.v2ex.com/t/1262230"
     }
   ]
 }
