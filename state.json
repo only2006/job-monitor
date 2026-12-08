@@ -130,6 +130,11 @@
     "jobs-1262579",
     "jobs-1262644",
     "jobs-1262681",
+    "jobs-1262784",
+    "jobs-1262864",
+    "jobs-1262937",
+    "jobs-1263023",
+    "jobs-1263064",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -168,7 +173,8 @@
     "remote-1262005",
     "remote-1262025",
     "remote-1262177",
-    "remote-1262230"
+    "remote-1262230",
+    "remote-1262836"
   ],
   "jobs": [
     {
@@ -3018,6 +3024,112 @@
       "is_ai_related": false,
       "summary": "远程高级Web前端，视频内容方向",
       "url": "https://www.v2ex.com/t/1262230"
+    },
+    {
+      "source_id": "jobs-1263064",
+      "title": "保险业务伙伴（青岛，人力资源转行）",
+      "company": null,
+      "city": "青岛",
+      "remote": false,
+      "salary": "3800元/月+提成",
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "青岛保险业务岗，底薪3800加提成",
+      "url": "https://www.v2ex.com/t/1263064"
+    },
+    {
+      "source_id": "jobs-1263023",
+      "title": "全栈工程师（中高级）",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": "18-26K",
+      "skills": [
+        "Go",
+        "PHP",
+        "Flutter",
+        "Vue",
+        "MongoDB",
+        "Redis",
+        "Elasticsearch",
+        "HLS"
+      ],
+      "is_ai_related": false,
+      "summary": "播放器产品全栈开发，18-26K",
+      "url": "https://www.v2ex.com/t/1263023"
+    },
+    {
+      "source_id": "jobs-1262937",
+      "title": "资深安全工程师（Remote）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "AWS",
+        "GCP",
+        "Linux",
+        "Kubernetes",
+        "CI/CD",
+        "IAM",
+        "LLM",
+        "Go"
+      ],
+      "is_ai_related": true,
+      "summary": "远程安全工程师，涉AI Agent与Web3安全",
+      "url": "https://www.v2ex.com/t/1262937"
+    },
+    {
+      "source_id": "jobs-1262864",
+      "title": "海外增长合伙人（AI看盘SaaS国际版）",
+      "company": "观潮 / TideView",
+      "city": null,
+      "remote": true,
+      "salary": "底薪$500/月+20%分成",
+      "skills": [],
+      "is_ai_related": true,
+      "summary": "AI看盘SaaS海外增长合伙人，远程",
+      "url": "https://www.v2ex.com/t/1262864"
+    },
+    {
+      "source_id": "jobs-1262784",
+      "title": "欧美 Web 全栈工程师 - 杭州",
+      "company": null,
+      "city": "杭州",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Vercel",
+        "Supabase",
+        "Tailwind CSS",
+        "HTML",
+        "JavaScript"
+      ],
+      "is_ai_related": false,
+      "summary": "杭州Web全栈，React/Next.js，兼职转全职",
+      "url": "https://www.v2ex.com/t/1262784"
+    },
+    {
+      "source_id": "remote-1262836",
+      "title": "游戏 UI/测试/制作人/体验师（Remote）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "Sketch",
+        "Figma",
+        "PS",
+        "AI",
+        "Axure",
+        "Visio"
+      ],
+      "is_ai_related": false,
+      "summary": "游戏UI/测试/制作人/体验师远程岗",
+      "url": "https://www.v2ex.com/t/1262836"
     }
   ]
 }
