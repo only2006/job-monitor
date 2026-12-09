@@ -135,6 +135,14 @@
     "jobs-1262937",
     "jobs-1263023",
     "jobs-1263064",
+    "jobs-1263110",
+    "jobs-1263127",
+    "jobs-1263135",
+    "jobs-1263145",
+    "jobs-1263146",
+    "jobs-1263226",
+    "jobs-1263325",
+    "jobs-1263373",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -3130,6 +3138,139 @@
       "is_ai_related": false,
       "summary": "游戏UI/测试/制作人/体验师远程岗",
       "url": "https://www.v2ex.com/t/1262836"
+    },
+    {
+      "source_id": "jobs-1263373",
+      "title": "远程高级 GO 开发工程师",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "20-37K",
+      "skills": [
+        "Go",
+        "Vue 3",
+        "RESTful API",
+        "gRPC",
+        "MongoDB",
+        "MySQL",
+        "Redis",
+        "Elasticsearch"
+      ],
+      "is_ai_related": true,
+      "summary": "远程高级Go后端，含大模型/RAG落地",
+      "url": "https://www.v2ex.com/t/1263373"
+    },
+    {
+      "source_id": "jobs-1263325",
+      "title": "高级安全工程师（Senior Security Engineer）",
+      "company": "Signalplus",
+      "city": "新加坡",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "AWS",
+        "Kubernetes",
+        "Wiz",
+        "CrowdStrike",
+        "SIEM",
+        "EDR",
+        "Linux",
+        "Python"
+      ],
+      "is_ai_related": false,
+      "summary": "新加坡高级安全工程师，需数字资产经验",
+      "url": "https://www.v2ex.com/t/1263325"
+    },
+    {
+      "source_id": "jobs-1263226",
+      "title": "Agent 全栈工程师",
+      "company": null,
+      "city": "上海",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "LLM Agent",
+        "RAG",
+        "AI Coding",
+        "AI Workflow",
+        "Multi-Agent"
+      ],
+      "is_ai_related": true,
+      "summary": "上海Agent全栈，电商AI应用落地",
+      "url": "https://www.v2ex.com/t/1263226"
+    },
+    {
+      "source_id": "jobs-1263146",
+      "title": "逆向工程师（Tinder/Badoo 风控）",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "Android",
+        "iOS",
+        "SSL Pinning",
+        "SO",
+        "JA3",
+        "JA4"
+      ],
+      "is_ai_related": false,
+      "summary": "海外社交App逆向与风控绕过合作",
+      "url": "https://www.v2ex.com/t/1263146"
+    },
+    {
+      "source_id": "jobs-1263145",
+      "title": "做市系统后端开发工程师",
+      "company": null,
+      "city": "香港",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "Go"
+      ],
+      "is_ai_related": false,
+      "summary": "Go做市及合约交易系统后端",
+      "url": "https://www.v2ex.com/t/1263145"
+    },
+    {
+      "source_id": "jobs-1263135",
+      "title": "总经办运营专员",
+      "company": "深圳星图跃动科技有限公司",
+      "city": "深圳",
+      "remote": false,
+      "salary": "15,000–20,000 元/月",
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "深圳前海总经办运营，需用AI工具",
+      "url": "https://www.v2ex.com/t/1263135"
+    },
+    {
+      "source_id": "jobs-1263127",
+      "title": "AI Agent 研发 tech lead",
+      "company": null,
+      "city": "北京",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "AI Agent"
+      ],
+      "is_ai_related": true,
+      "summary": "北京海淀AI Agent研发TechLead",
+      "url": "https://www.v2ex.com/t/1263127"
+    },
+    {
+      "source_id": "jobs-1263110",
+      "title": "Python 开发工程师",
+      "company": null,
+      "city": "广州",
+      "remote": false,
+      "salary": "15-25K",
+      "skills": [
+        "Python"
+      ],
+      "is_ai_related": false,
+      "summary": "半导体设备Python后端，对接硬件",
+      "url": "https://www.v2ex.com/t/1263110"
     }
   ]
 }
