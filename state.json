@@ -143,6 +143,12 @@
     "jobs-1263226",
     "jobs-1263325",
     "jobs-1263373",
+    "jobs-1263436",
+    "jobs-1263446",
+    "jobs-1263472",
+    "jobs-1263506",
+    "jobs-1263709",
+    "jobs-1263713",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -182,7 +188,8 @@
     "remote-1262025",
     "remote-1262177",
     "remote-1262230",
-    "remote-1262836"
+    "remote-1262836",
+    "remote-1263459"
   ],
   "jobs": [
     {
@@ -3271,6 +3278,112 @@
       "is_ai_related": false,
       "summary": "半导体设备Python后端，对接硬件",
       "url": "https://www.v2ex.com/t/1263110"
+    },
+    {
+      "source_id": "jobs-1263713",
+      "title": "[兼职/远程] 如果英语是你的工作语言，请进；自由远程，按周结算（最高 3000）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "250-2000元/项目",
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "征集英文项目资料，兼职远程按项目结算",
+      "url": "https://www.v2ex.com/t/1263713"
+    },
+    {
+      "source_id": "jobs-1263709",
+      "title": "约定好的面试不来也不说的人是什么心理？",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "讨论候选人爽约面试的心理，非招聘",
+      "url": "https://www.v2ex.com/t/1263709"
+    },
+    {
+      "source_id": "jobs-1263506",
+      "title": "内推 | Oracle/ Java 软件开发工程师 | 苏州",
+      "company": null,
+      "city": "苏州",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "Oracle",
+        "Java",
+        "SQL",
+        "PL/SQL",
+        "Scrum"
+      ],
+      "is_ai_related": false,
+      "summary": "苏州内推Oracle/Java软件开发工程师",
+      "url": "https://www.v2ex.com/t/1263506"
+    },
+    {
+      "source_id": "jobs-1263472",
+      "title": "做马甲包上架的联系我",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "寻找马甲包上架合作，信息极少",
+      "url": "https://www.v2ex.com/t/1263472"
+    },
+    {
+      "source_id": "jobs-1263446",
+      "title": "招聘（AI/Web3/Quant）：C++/安全工程师/服务端/链上数据/EVM 交易路由/做市系统后端/CBO/CMO/运营负责人/合规负责人/合规官/做市与对冲负责人/产品/运营/市场/商务 BD",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "C++",
+        "Web3",
+        "EVM",
+        "Quant"
+      ],
+      "is_ai_related": false,
+      "summary": "Web3/量化多岗位全职远程招聘",
+      "url": "https://www.v2ex.com/t/1263446"
+    },
+    {
+      "source_id": "jobs-1263436",
+      "title": "「上海全职」Brix 招聘技术 PM（AI 数据质量与 RL 环境验收），不卡数据背景",
+      "company": "Brix",
+      "city": "上海",
+      "remote": false,
+      "salary": "Open",
+      "skills": [
+        "RL",
+        "AI"
+      ],
+      "is_ai_related": true,
+      "summary": "上海全职技术PM，负责AI数据质量与RL环境验收",
+      "url": "https://www.v2ex.com/t/1263436"
+    },
+    {
+      "source_id": "remote-1263459",
+      "title": "远程（年前技术岗位不多了）资深大数据开发工程师/AI 研发工程师/高级 GO 开发工程师/Go 全栈后端工程师/Go 后端开发工程师/AI 全栈开发工程师/后端工程师（高级/资深 Golang 开发工程师-视频播放方向）/高级后端架构师",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "面议",
+      "skills": [
+        "Spark",
+        "Spark SQL",
+        "Kafka",
+        "Flink",
+        "ClickHouse",
+        "Golang",
+        "大数据"
+      ],
+      "is_ai_related": true,
+      "summary": "远程多技术岗，含大数据与AI研发",
+      "url": "https://www.v2ex.com/t/1263459"
     }
   ]
 }
