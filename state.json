@@ -149,6 +149,13 @@
     "jobs-1263506",
     "jobs-1263709",
     "jobs-1263713",
+    "jobs-1263767",
+    "jobs-1263806",
+    "jobs-1263873",
+    "jobs-1263904",
+    "jobs-1263910",
+    "jobs-1263989",
+    "jobs-1263994",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -189,7 +196,9 @@
     "remote-1262177",
     "remote-1262230",
     "remote-1262836",
-    "remote-1263459"
+    "remote-1263459",
+    "remote-1263857",
+    "remote-1263950"
   ],
   "jobs": [
     {
@@ -3384,6 +3393,27 @@
       "is_ai_related": true,
       "summary": "远程多技术岗，含大数据与AI研发",
       "url": "https://www.v2ex.com/t/1263459"
+    },
+    {
+      "source_id": "remote-1263857",
+      "title": "招<远程>Web 开发工程师（前端/全栈通用）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "Vue3",
+        "React",
+        "TypeScript",
+        "Vite",
+        "Webpack",
+        "Monorepo",
+        "CI/CD",
+        "GraphQL"
+      ],
+      "is_ai_related": true,
+      "summary": "远程Web前端开发，负责AI交互平台前端",
+      "url": "https://www.v2ex.com/t/1263857"
     }
   ]
 }
