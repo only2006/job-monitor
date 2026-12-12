@@ -156,6 +156,11 @@
     "jobs-1263910",
     "jobs-1263989",
     "jobs-1263994",
+    "jobs-1264048",
+    "jobs-1264099",
+    "jobs-1264103",
+    "jobs-1264105",
+    "jobs-1264113",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -197,6 +202,7 @@
     "remote-1262230",
     "remote-1262836",
     "remote-1263459",
+    "remote-1263767",
     "remote-1263857",
     "remote-1263950"
   ],
@@ -3414,6 +3420,102 @@
       "is_ai_related": true,
       "summary": "远程Web前端开发，负责AI交互平台前端",
       "url": "https://www.v2ex.com/t/1263857"
+    },
+    {
+      "source_id": "jobs-1264113",
+      "title": "ai 开发工程师（前端/全栈通用）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "Vue3",
+        "React",
+        "TypeScript",
+        "Vite",
+        "Webpack",
+        "Monorepo",
+        "CI/CD",
+        "GraphQL"
+      ],
+      "is_ai_related": true,
+      "summary": "AI交互平台前端开发，需流式对话经验",
+      "url": "https://www.v2ex.com/t/1264113"
+    },
+    {
+      "source_id": "jobs-1264105",
+      "title": "AI 对初级岗位的冲击，美国已经走在前了",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "讨论AI对初级岗位冲击的帖子",
+      "url": "https://www.v2ex.com/t/1264105"
+    },
+    {
+      "source_id": "jobs-1264103",
+      "title": "远程 Go 后端开发工程师",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "20K",
+      "skills": [
+        "Go",
+        "MySQL",
+        "Redis",
+        "gRPC",
+        "HTTP API",
+        "RPC",
+        "Linux",
+        "go-zero"
+      ],
+      "is_ai_related": false,
+      "summary": "游戏平台Go后端开发，远程协作",
+      "url": "https://www.v2ex.com/t/1264103"
+    },
+    {
+      "source_id": "jobs-1264099",
+      "title": "找一个靠谱设计，对 UI 设计，UI 动画理解深入",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "招兼职合伙UI设计师，海外项目",
+      "url": "https://www.v2ex.com/t/1264099"
+    },
+    {
+      "source_id": "jobs-1264048",
+      "title": "技术岗位专场 ｜ 33 个在招，全远程办公",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "Golang",
+        "Java",
+        "SpringBoot",
+        "Flutter",
+        "Rust"
+      ],
+      "is_ai_related": true,
+      "summary": "33个全远程技术岗位汇总，含AI算法",
+      "url": "https://www.v2ex.com/t/1264048"
+    },
+    {
+      "source_id": "remote-1263767",
+      "title": "招聘岗位汇总｜307 个在招岗位，技术、AI、运营及内容方向，可在线查看 JD",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": true,
+      "summary": "307个在招岗位汇总，含AI与内容方向",
+      "url": "https://www.v2ex.com/t/1263767"
     }
   ]
 }
