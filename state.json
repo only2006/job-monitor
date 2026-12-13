@@ -161,6 +161,7 @@
     "jobs-1264103",
     "jobs-1264105",
     "jobs-1264113",
+    "jobs-1264304",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -204,7 +205,8 @@
     "remote-1263459",
     "remote-1263767",
     "remote-1263857",
-    "remote-1263950"
+    "remote-1263950",
+    "remote-1264113"
   ],
   "jobs": [
     {
@@ -3516,6 +3518,43 @@
       "is_ai_related": true,
       "summary": "307个在招岗位汇总，含AI与内容方向",
       "url": "https://www.v2ex.com/t/1263767"
+    },
+    {
+      "source_id": "jobs-1264304",
+      "title": "招聘（AI/Web3/Quant）： C++/安全工程师/服务端/链上数据/EVM 交易路由/做市系统后端/CBO/CMO/运营负责人/合规负责人/合规官/做市与对冲负责人/产品/运营/市场/商务 BD",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "C++",
+        "Web3",
+        "EVM"
+      ],
+      "is_ai_related": false,
+      "summary": "Web3/量化公司多岗位招聘，含C++、合规、市场等",
+      "url": "https://www.v2ex.com/t/1264304"
+    },
+    {
+      "source_id": "remote-1264113",
+      "title": "招个前端 remote 有流式对话经验的",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "Vue3",
+        "React",
+        "TypeScript",
+        "Vite",
+        "Webpack",
+        "Monorepo",
+        "CI/CD",
+        "GraphQL"
+      ],
+      "is_ai_related": true,
+      "summary": "远程AI开发工程师，负责大模型流式对话前端",
+      "url": "https://www.v2ex.com/t/1264113"
     }
   ]
 }
