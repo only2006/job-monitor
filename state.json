@@ -162,6 +162,10 @@
     "jobs-1264105",
     "jobs-1264113",
     "jobs-1264304",
+    "jobs-1264449",
+    "jobs-1264518",
+    "jobs-1264546",
+    "jobs-1264608",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -3555,6 +3559,78 @@
       "is_ai_related": true,
       "summary": "远程AI开发工程师，负责大模型流式对话前端",
       "url": "https://www.v2ex.com/t/1264113"
+    },
+    {
+      "source_id": "jobs-1264608",
+      "title": "招聘资深数值策划 18-35K",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "20-35K",
+      "skills": [
+        "Python",
+        "C++",
+        "Golang",
+        "Perl",
+        "PHP",
+        "Java",
+        "R",
+        "Matlab"
+      ],
+      "is_ai_related": false,
+      "summary": "中高级数值策划，概率游戏数值建模，全职远程",
+      "url": "https://www.v2ex.com/t/1264608"
+    },
+    {
+      "source_id": "jobs-1264546",
+      "title": "系统架构师-杭州，薪资：50-60W",
+      "company": null,
+      "city": "杭州",
+      "remote": false,
+      "salary": "50-60W",
+      "skills": [
+        "DDD",
+        "ERP",
+        "API",
+        "消息队列",
+        "ETL"
+      ],
+      "is_ai_related": false,
+      "summary": "资深架构师，主导业财一体化平台架构落地",
+      "url": "https://www.v2ex.com/t/1264546"
+    },
+    {
+      "source_id": "jobs-1264518",
+      "title": "重庆新能源车企招人-座舱系统开发/CICD 集成/测试都有",
+      "company": null,
+      "city": "重庆",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "CAN",
+        "Lin",
+        "DDS",
+        "SOME/IP",
+        "ARXML",
+        "Android",
+        "Linux",
+        "QNX"
+      ],
+      "is_ai_related": false,
+      "summary": "新能源车企座舱系统开发、CICD集成与测试岗位",
+      "url": "https://www.v2ex.com/t/1264518"
+    },
+    {
+      "source_id": "jobs-1264449",
+      "title": "[内推]20261214 渣打银行 广州 & 天津 | 63 个在招岗位",
+      "company": "渣打银行",
+      "city": "广州",
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "渣打银行广州天津63个社招岗位内推",
+      "url": "https://www.v2ex.com/t/1264449"
     }
   ]
 }
