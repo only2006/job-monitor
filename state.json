@@ -166,6 +166,16 @@
     "jobs-1264518",
     "jobs-1264546",
     "jobs-1264608",
+    "jobs-1264666",
+    "jobs-1264811",
+    "jobs-1264813",
+    "jobs-1264835",
+    "jobs-1264848",
+    "jobs-1264853",
+    "jobs-1264880",
+    "jobs-1264898",
+    "jobs-1264922",
+    "jobs-1264981",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -210,7 +220,10 @@
     "remote-1263767",
     "remote-1263857",
     "remote-1263950",
-    "remote-1264113"
+    "remote-1264113",
+    "remote-1264608",
+    "remote-1264681",
+    "remote-1264692"
   ],
   "jobs": [
     {
@@ -3631,6 +3644,243 @@
       "is_ai_related": false,
       "summary": "渣打银行广州天津63个社招岗位内推",
       "url": "https://www.v2ex.com/t/1264449"
+    },
+    {
+      "source_id": "jobs-1264981",
+      "title": "问一下，现在上 V2EX 还有应届生吗？",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "讨论V2EX应届生，提及校招岗位",
+      "url": "https://www.v2ex.com/t/1264981"
+    },
+    {
+      "source_id": "jobs-1264922",
+      "title": "[杭州余杭] 招聘 1 个 全栈开发工程师 经验要求 5 年左右",
+      "company": null,
+      "city": "杭州",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "Python",
+        "Go",
+        "Node.js",
+        "Java",
+        "Django",
+        "Flask",
+        "Spring Boot",
+        "React"
+      ],
+      "is_ai_related": false,
+      "summary": "杭州余杭招全栈开发，3-5年经验",
+      "url": "https://www.v2ex.com/t/1264922"
+    },
+    {
+      "source_id": "jobs-1264898",
+      "title": "remote 需要有百万以上大流量网站 seo 经验",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "Vue",
+        "Nuxt",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "TypeScript",
+        "Node.js",
+        "Redis"
+      ],
+      "is_ai_related": false,
+      "summary": "远程招前端，需大流量网站SEO经验",
+      "url": "https://www.v2ex.com/t/1264898"
+    },
+    {
+      "source_id": "jobs-1264880",
+      "title": "[招聘信息] 急：数据治理研发工程师 20-35K，不接受远程，符合 JD，欢迎投递简历，招聘信息，长期有效，投~BASE 江苏常州",
+      "company": null,
+      "city": "常州",
+      "remote": false,
+      "salary": "20-35K",
+      "skills": [
+        "Java",
+        "Go",
+        "Python",
+        "Linux",
+        "Docker",
+        "ETL"
+      ],
+      "is_ai_related": false,
+      "summary": "常州招数据治理研发，20-35K",
+      "url": "https://www.v2ex.com/t/1264880"
+    },
+    {
+      "source_id": "jobs-1264853",
+      "title": "[内推]坐标北京，有一个前端的 HC",
+      "company": null,
+      "city": "北京",
+      "remote": false,
+      "salary": "15-30k",
+      "skills": [
+        "Shopify",
+        "JavaScript",
+        "HTML",
+        "Schema",
+        "hreflang"
+      ],
+      "is_ai_related": false,
+      "summary": "北京招前端，海外独立站方向",
+      "url": "https://www.v2ex.com/t/1264853"
+    },
+    {
+      "source_id": "jobs-1264848",
+      "title": "[招聘信息] AI 研发交付工程师（汽车电子方向 · 客户现场交付）20-40K（着急岗位，也是长期招聘岗位）\r\n，符合条件，欢迎随时投递简历到邮箱，不接受远程",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": "20-40K",
+      "skills": [
+        "C",
+        "Python",
+        "Clang",
+        "Tree-sitter",
+        "LLM",
+        "AUTOSAR",
+        "RTOS"
+      ],
+      "is_ai_related": true,
+      "summary": "招AI研发交付工程师，汽车电子方向",
+      "url": "https://www.v2ex.com/t/1264848"
+    },
+    {
+      "source_id": "jobs-1264835",
+      "title": "弹性计算虚拟化招聘了，直推自己的小组，全程服务，对岗位有什么疑问，可以直接微信我咨询。",
+      "company": "阿里云",
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": true,
+      "summary": "阿里云弹性计算多岗位内推，P7",
+      "url": "https://www.v2ex.com/t/1264835"
+    },
+    {
+      "source_id": "jobs-1264813",
+      "title": "[远程兼职] 动动乐园招推广合作伙伴",
+      "company": "动动乐园",
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "远程兼职推广，拉新奖励与付费分成",
+      "url": "https://www.v2ex.com/t/1264813"
+    },
+    {
+      "source_id": "jobs-1264811",
+      "title": "[内推]阿里云智能-解决方案架构师（AI Infra 方向）-华东大区（杭州/南京/上海）40-70k",
+      "company": "阿里云",
+      "city": null,
+      "remote": false,
+      "salary": "40-70k",
+      "skills": [
+        "GPU",
+        "PPU",
+        "KV Cache",
+        "Continuous Batching",
+        "TP/DP/CP/PP",
+        "PD 分离",
+        "Qwen",
+        "DeepSeek"
+      ],
+      "is_ai_related": true,
+      "summary": "阿里云AI Infra解决方案架构师，金融客户大模型部署",
+      "url": "https://www.v2ex.com/t/1264811"
+    },
+    {
+      "source_id": "jobs-1264666",
+      "title": "招一个 PHP 的兼职，base 上海，但日常远程",
+      "company": null,
+      "city": "上海",
+      "remote": true,
+      "salary": "6~10K 每月",
+      "skills": [
+        "PHP",
+        "ThinkPHP",
+        "Redis",
+        "RabbitMQ",
+        "Java"
+      ],
+      "is_ai_related": false,
+      "summary": "PHP兼职，ThinkPHP项目API开发，日常远程",
+      "url": "https://www.v2ex.com/t/1264666"
+    },
+    {
+      "source_id": "remote-1264692",
+      "title": "远程线上办公（岗位长期稳定）高级 Web 前端开发工程师（Nuxt 方向）薪资范围 30-50k",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "30-50k",
+      "skills": [
+        "Vue 3",
+        "Nuxt 3",
+        "Nuxt 4",
+        "SSR",
+        "SSG",
+        "Monorepo",
+        "CI/CD",
+        "SEO"
+      ],
+      "is_ai_related": false,
+      "summary": "远程高级前端，Nuxt架构与性能优化",
+      "url": "https://www.v2ex.com/t/1264692"
+    },
+    {
+      "source_id": "remote-1264681",
+      "title": "招<远程>高级 Web 前端开发工程师（Nuxt 方向）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "面议",
+      "skills": [
+        "Vue 3",
+        "Nuxt 3",
+        "Nuxt 4",
+        "SSR",
+        "SSG",
+        "Monorepo",
+        "CI/CD",
+        "SEO"
+      ],
+      "is_ai_related": false,
+      "summary": "远程高级前端，Nuxt架构与性能优化",
+      "url": "https://www.v2ex.com/t/1264681"
+    },
+    {
+      "source_id": "remote-1264608",
+      "title": "招聘资深数值策划 18-35K",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "20-35K",
+      "skills": [
+        "Python",
+        "C++",
+        "Golang",
+        "Perl",
+        "PHP",
+        "Java",
+        "R",
+        "Matlab"
+      ],
+      "is_ai_related": false,
+      "summary": "远程中高级游戏数值策划，概率游戏建模",
+      "url": "https://www.v2ex.com/t/1264608"
     }
   ]
 }
