@@ -176,6 +176,11 @@
     "jobs-1264898",
     "jobs-1264922",
     "jobs-1264981",
+    "jobs-1265202",
+    "jobs-1265204",
+    "jobs-1265242",
+    "jobs-1265245",
+    "jobs-1265254",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -223,7 +228,8 @@
     "remote-1264113",
     "remote-1264608",
     "remote-1264681",
-    "remote-1264692"
+    "remote-1264692",
+    "remote-1264968"
   ],
   "jobs": [
     {
@@ -3881,6 +3887,91 @@
       "is_ai_related": false,
       "summary": "远程中高级游戏数值策划，概率游戏建模",
       "url": "https://www.v2ex.com/t/1264608"
+    },
+    {
+      "source_id": "jobs-1265254",
+      "title": "[北京五道口] AI 公司求运维 SRE",
+      "company": null,
+      "city": "北京",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "阿里云",
+        "AWS",
+        "Python",
+        "Go",
+        "Linux",
+        "Docker",
+        "Kubernetes",
+        "Prometheus"
+      ],
+      "is_ai_related": false,
+      "summary": "北京五道口AI公司招SRE，负责公有云运维",
+      "url": "https://www.v2ex.com/t/1265254"
+    },
+    {
+      "source_id": "jobs-1265245",
+      "title": "工作了小半年，竟然啥都没攒下来",
+      "company": null,
+      "city": "东莞",
+      "remote": false,
+      "salary": "21k",
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "个人消费复盘帖，非招聘信息",
+      "url": "https://www.v2ex.com/t/1265245"
+    },
+    {
+      "source_id": "jobs-1265242",
+      "title": "招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "12-20k",
+      "skills": [
+        "ComfyUI"
+      ],
+      "is_ai_related": true,
+      "summary": "远程AI视频内容工程师，做AI短剧镜头生成",
+      "url": "https://www.v2ex.com/t/1265242"
+    },
+    {
+      "source_id": "jobs-1265204",
+      "title": "青岛市区保险销售招人",
+      "company": null,
+      "city": "青岛",
+      "remote": false,
+      "salary": "3800",
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "青岛市区招保险销售，底薪3800",
+      "url": "https://www.v2ex.com/t/1265204"
+    },
+    {
+      "source_id": "jobs-1265202",
+      "title": "武汉招聘｜我们团队 100% AI Coding，寻找真正懂产品、能独立交付的工程师",
+      "company": "武汉锂钠氪锶科技有限公司",
+      "city": "武汉",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "Linux"
+      ],
+      "is_ai_related": true,
+      "summary": "武汉招应用交付工程师，100% AI Coding",
+      "url": "https://www.v2ex.com/t/1265202"
+    },
+    {
+      "source_id": "remote-1264968",
+      "title": "国内有远程办公/WFH 职位的公示网站吗",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "询问国内远程职位公示网站，非招聘",
+      "url": "https://www.v2ex.com/t/1264968"
     }
   ]
 }
