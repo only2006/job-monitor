@@ -181,6 +181,7 @@
     "jobs-1265242",
     "jobs-1265245",
     "jobs-1265254",
+    "jobs-1265385",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -229,7 +230,9 @@
     "remote-1264608",
     "remote-1264681",
     "remote-1264692",
-    "remote-1264968"
+    "remote-1264968",
+    "remote-1265242",
+    "remote-1265376"
   ],
   "jobs": [
     {
@@ -3972,6 +3975,53 @@
       "is_ai_related": false,
       "summary": "询问国内远程职位公示网站，非招聘",
       "url": "https://www.v2ex.com/t/1264968"
+    },
+    {
+      "source_id": "jobs-1265385",
+      "title": "寻找 AI 模型部署与底层硬件合作方 恒玄 BES2700 / BES2800（或同级 NPU 音频平台）",
+      "company": null,
+      "city": "深圳",
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "BES2700",
+        "BES2800",
+        "NPU",
+        "INT8",
+        "ONNX",
+        "PyTorch",
+        "I2S",
+        "PDM"
+      ],
+      "is_ai_related": true,
+      "summary": "恒玄音频SoC上NPU部署语音AI模型及PCBA底层开发合作",
+      "url": "https://www.v2ex.com/t/1265385"
+    },
+    {
+      "source_id": "remote-1265376",
+      "title": "远程办公「客服质检专员」 Crypto 交易所线上工单客服质检",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "远程客服质检，审核英文客服对谈并优化SOP",
+      "url": "https://www.v2ex.com/t/1265376"
+    },
+    {
+      "source_id": "remote-1265242",
+      "title": "招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "12-20k",
+      "skills": [
+        "ComfyUI"
+      ],
+      "is_ai_related": true,
+      "summary": "远程AI短剧镜头生成，控制一致性与算力效率",
+      "url": "https://www.v2ex.com/t/1265242"
     }
   ]
 }
