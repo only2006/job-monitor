@@ -189,6 +189,7 @@
     "jobs-1265658",
     "jobs-1265782",
     "jobs-1265829",
+    "jobs-1265950",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -4171,6 +4172,27 @@
       "is_ai_related": false,
       "summary": "远程游戏数值策划，概率与数学建模",
       "url": "https://www.v2ex.com/t/1265716"
+    },
+    {
+      "source_id": "jobs-1265950",
+      "title": "[南京] SHEIN 内推：算法、 Java 后台、安全、数据/数仓、架构等， 20-90k。12.19 更新",
+      "company": "SHEIN",
+      "city": "南京",
+      "remote": false,
+      "salary": "20K-90K",
+      "skills": [
+        "Java",
+        "机器学习",
+        "深度学习",
+        "大模型",
+        "A/B",
+        "高并发",
+        "高可用",
+        "分布式"
+      ],
+      "is_ai_related": true,
+      "summary": "SHEIN南京技术岗内推，算法/Java/安全/数据等",
+      "url": "https://www.v2ex.com/t/1265950"
     }
   ]
 }
