@@ -29,8 +29,6 @@ output/
 
 `.github/workflows/daily.yml`：每天 UTC 0:00（北京 08:00）自动跑，把 `output/` 和 `state.json` 提交回仓库。也可以手动 Run workflow 触发。
 
-上线前需在仓库 **Settings → Secrets and variables → Actions** 配置 `DEEPSEEK_API_KEY`，值绝不能写进 workflow 文件。
-
 注意两点：cron 按 UTC 算；仓库 60 天无任何提交时 GitHub 会自动停用 schedule，每周随手 commit 一次即可。
 
 ## 目录
