@@ -190,6 +190,9 @@
     "jobs-1265782",
     "jobs-1265829",
     "jobs-1265950",
+    "jobs-1266046",
+    "jobs-1266050",
+    "jobs-1266086",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -4193,6 +4196,64 @@
       "is_ai_related": true,
       "summary": "SHEIN南京技术岗内推，算法/Java/安全/数据等",
       "url": "https://www.v2ex.com/t/1265950"
+    },
+    {
+      "source_id": "jobs-1266086",
+      "title": "AI BD Director / 硬件拓展总监（深圳）/ 高级服务端（Go）/ 做市系统后端（Go）/ 高级安全 / 链上数据开发 / EVM 交易路由 / C++低延迟交易系统 / C++交易系统专家",
+      "company": null,
+      "city": "深圳",
+      "remote": true,
+      "salary": "RMB 50-70K/m +回款提成，上不封顶",
+      "skills": [
+        "Go",
+        "C++",
+        "EVM"
+      ],
+      "is_ai_related": true,
+      "summary": "硅谷AI团队招BD总监及Go/C++后端等多岗",
+      "url": "https://www.v2ex.com/t/1266086"
+    },
+    {
+      "source_id": "jobs-1266050",
+      "title": "日本科技团队急招中/高级 Go 开发（15 HC）| 35K-70K RMB/月 | 正规工签",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": "35K-70K RMB/月",
+      "skills": [
+        "Go",
+        "Rust",
+        "C",
+        "C++",
+        "Zig",
+        "Erlang",
+        "NewSQL",
+        "NoSQL"
+      ],
+      "is_ai_related": false,
+      "summary": "海外团队招15名中高级Go开发，高并发分布式",
+      "url": "https://www.v2ex.com/t/1266050"
+    },
+    {
+      "source_id": "jobs-1266046",
+      "title": "海外科技团队急招中/高级 Go 开发（15 HC）| 35K-70K RMB/月 | 正规工签",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": "35K-70K RMB/月",
+      "skills": [
+        "Go",
+        "Rust",
+        "C",
+        "C++",
+        "Zig",
+        "Erlang",
+        "NewSQL",
+        "NoSQL"
+      ],
+      "is_ai_related": false,
+      "summary": "海外团队招15名中高级Go开发，高并发分布式",
+      "url": "https://www.v2ex.com/t/1266046"
     }
   ]
 }
