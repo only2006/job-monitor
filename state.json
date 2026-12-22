@@ -193,6 +193,10 @@
     "jobs-1266046",
     "jobs-1266050",
     "jobs-1266086",
+    "jobs-1266279",
+    "jobs-1266303",
+    "jobs-1266331",
+    "jobs-1266433",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -4254,6 +4258,75 @@
       "is_ai_related": false,
       "summary": "海外团队招15名中高级Go开发，高并发分布式",
       "url": "https://www.v2ex.com/t/1266046"
+    },
+    {
+      "source_id": "jobs-1266433",
+      "title": "[济南] FPGA 全职开发（位于新型研究型大学）(10~25k rmb/月)",
+      "company": null,
+      "city": "济南",
+      "remote": false,
+      "salary": "10~25k rmb/月",
+      "skills": [
+        "FPGA",
+        "Verilog",
+        "Xilinx",
+        "Altera",
+        "SPI",
+        "UART",
+        "PLL",
+        "Altium Designer"
+      ],
+      "is_ai_related": false,
+      "summary": "FPGA逻辑开发，Verilog编码与板级调试",
+      "url": "https://www.v2ex.com/t/1266433"
+    },
+    {
+      "source_id": "jobs-1266331",
+      "title": "上海游戏公司招游戏 sdk 经验的 Web 研发组长（研发技术平台）",
+      "company": "鹰角网络",
+      "city": "上海",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "Web",
+        "SDK"
+      ],
+      "is_ai_related": false,
+      "summary": "游戏平台Web端研发组长，5年以上经验",
+      "url": "https://www.v2ex.com/t/1266331"
+    },
+    {
+      "source_id": "jobs-1266303",
+      "title": "上海游戏公司招 系统运维专家（中间件方向）",
+      "company": "鹰角网络",
+      "city": "上海",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "Nginx",
+        "Redis",
+        "Elasticsearch",
+        "Apollo",
+        "Kafka",
+        "RabbitMQ",
+        "Minio",
+        "TDengine"
+      ],
+      "is_ai_related": false,
+      "summary": "中间件运维专家，5年以上中间件运维经验",
+      "url": "https://www.v2ex.com/t/1266303"
+    },
+    {
+      "source_id": "jobs-1266279",
+      "title": "[内推]20261221 渣打银行 广州 & 天津 | 73 个在招岗位",
+      "company": "渣打银行",
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "渣打银行广州天津73个社招岗位内推",
+      "url": "https://www.v2ex.com/t/1266279"
     }
   ]
 }
