@@ -197,6 +197,11 @@
     "jobs-1266303",
     "jobs-1266331",
     "jobs-1266433",
+    "jobs-1266620",
+    "jobs-1266645",
+    "jobs-1266733",
+    "jobs-1266850",
+    "jobs-1266903",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -248,7 +253,9 @@
     "remote-1264968",
     "remote-1265242",
     "remote-1265376",
-    "remote-1265716"
+    "remote-1265716",
+    "remote-1266626",
+    "remote-1266714"
   ],
   "jobs": [
     {
@@ -4327,6 +4334,129 @@
       "is_ai_related": false,
       "summary": "渣打银行广州天津73个社招岗位内推",
       "url": "https://www.v2ex.com/t/1266279"
+    },
+    {
+      "source_id": "jobs-1266903",
+      "title": "资深 C++ 交易系统专家/架构师（Web3，远程办公）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "C++",
+        "C++11",
+        "C++14",
+        "C++17",
+        "Linux",
+        "多线程",
+        "网络编程",
+        "异步 I/O"
+      ],
+      "is_ai_related": false,
+      "summary": "Web3 高性能交易系统 C++ 架构研发，远程",
+      "url": "https://www.v2ex.com/t/1266903"
+    },
+    {
+      "source_id": "jobs-1266850",
+      "title": "影游商业化策划，高级产品经理",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "15-25K",
+      "skills": [
+        "H5"
+      ],
+      "is_ai_related": false,
+      "summary": "互动影游 H5 改编商业化策划及高级产品经理",
+      "url": "https://www.v2ex.com/t/1266850"
+    },
+    {
+      "source_id": "jobs-1266733",
+      "title": "AI BD Director 硬件拓展总监（深圳）高级服务端（Go）做市系统后端（Go），头部互联网大厂也可 高级安全 链上数据开发 EVM 交易路由 C++低延迟交易系统 C++交易系统专家",
+      "company": null,
+      "city": "深圳",
+      "remote": true,
+      "salary": "RMB 50-70K/m +回款提成",
+      "skills": [
+        "Go",
+        "C++",
+        "EVM"
+      ],
+      "is_ai_related": false,
+      "summary": "AI 客户合作总监及硬件行业商务拓展总监",
+      "url": "https://www.v2ex.com/t/1266733"
+    },
+    {
+      "source_id": "jobs-1266645",
+      "title": "外企招人有人来吗？ AI 安全治理和 OT 安全",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "外企招聘 AI 安全治理和 OT 安全岗位",
+      "url": "https://www.v2ex.com/t/1266645"
+    },
+    {
+      "source_id": "jobs-1266620",
+      "title": "［东京］GSD 招 IT 软件开发工程师｜ Java / .NET / PHP / C++ / Python 方向均可，日语 N2 起",
+      "company": "株式会社 GSD（Global Solutions Delivery）",
+      "city": "东京",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "Java",
+        ".NET",
+        "PHP",
+        "C++",
+        "Python"
+      ],
+      "is_ai_related": false,
+      "summary": "东京对日 IT 业务招 PM/PL 和软件工程师",
+      "url": "https://www.v2ex.com/t/1266620"
+    },
+    {
+      "source_id": "remote-1266714",
+      "title": "[远程] 海外 Web3 团队招技术负责人 / 高级后端工程师，5000-12000 USD/月，英文面试",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "5000-12000 USD/月",
+      "skills": [
+        "Java",
+        "React",
+        "Next.js",
+        "Web3",
+        "Spring Boot",
+        "TypeScript",
+        "MySQL",
+        "PostgreSQL"
+      ],
+      "is_ai_related": false,
+      "summary": "海外 Web3 团队招技术负责人和高级后端工程师",
+      "url": "https://www.v2ex.com/t/1266714"
+    },
+    {
+      "source_id": "remote-1266626",
+      "title": "[远程] 海外 Web3 团队招高级全栈 / 智能合约工程师，5000-8000 USD/月，英文面试",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "5000-8000 USD/月",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Solidity",
+        "Rust",
+        "Anchor"
+      ],
+      "is_ai_related": false,
+      "summary": "海外 Web3 团队招高级全栈和智能合约工程师",
+      "url": "https://www.v2ex.com/t/1266626"
     }
   ]
 }
