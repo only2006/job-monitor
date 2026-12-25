@@ -205,6 +205,13 @@
     "jobs-1267126",
     "jobs-1267165",
     "jobs-1267193",
+    "jobs-1267234",
+    "jobs-1267326",
+    "jobs-1267350",
+    "jobs-1267357",
+    "jobs-1267359",
+    "jobs-1267467",
+    "jobs-1267510",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -259,7 +266,10 @@
     "remote-1265716",
     "remote-1266626",
     "remote-1266714",
-    "remote-1266903"
+    "remote-1266903",
+    "remote-1267336",
+    "remote-1267386",
+    "remote-1267409"
   ],
   "jobs": [
     {
@@ -4530,6 +4540,176 @@
       "is_ai_related": false,
       "summary": "远程Web3交易系统C++架构师",
       "url": "https://www.v2ex.com/t/1266903"
+    },
+    {
+      "source_id": "jobs-1267510",
+      "title": "请问有人参加了最近的华为社招的机考了吗",
+      "company": "华为",
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "询问华为社招机考难度与形式",
+      "url": "https://www.v2ex.com/t/1267510"
+    },
+    {
+      "source_id": "jobs-1267467",
+      "title": "[保定/北京-长城国际] 诚聘资深运维 | 5 年 + 经验 | 薪资 HR 面议",
+      "company": "长城国际",
+      "city": "保定",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "云原生",
+        "容器化",
+        "K8s",
+        "堡垒机",
+        "SFTP",
+        "中间件",
+        "SQL",
+        "Linux"
+      ],
+      "is_ai_related": false,
+      "summary": "招资深运维，负责海外云基础设施与K8s",
+      "url": "https://www.v2ex.com/t/1267467"
+    },
+    {
+      "source_id": "jobs-1267359",
+      "title": "上海，招有经验的爬虫工程师，薪资 OPEN",
+      "company": null,
+      "city": "上海",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "爬虫",
+        "逆向",
+        "安卓虚拟化"
+      ],
+      "is_ai_related": false,
+      "summary": "招爬虫工程师，需APP端爬虫与逆向经验",
+      "url": "https://www.v2ex.com/t/1267359"
+    },
+    {
+      "source_id": "jobs-1267357",
+      "title": "高级前端开发工程师（PWA / Web 播放器方向）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "30-40K",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "Vue3",
+        "PWA"
+      ],
+      "is_ai_related": false,
+      "summary": "远程高级前端，负责PWA与Web播放器",
+      "url": "https://www.v2ex.com/t/1267357"
+    },
+    {
+      "source_id": "jobs-1267350",
+      "title": "渗透测试工程师（广州）",
+      "company": null,
+      "city": "广州",
+      "remote": false,
+      "salary": "15k—25k",
+      "skills": [
+        "渗透测试",
+        "红队",
+        "OWASP Top 10",
+        "MITRE ATT&CK",
+        "OSCP"
+      ],
+      "is_ai_related": false,
+      "summary": "广州招渗透测试工程师，红队实操经验",
+      "url": "https://www.v2ex.com/t/1267350"
+    },
+    {
+      "source_id": "jobs-1267326",
+      "title": "招聘 ERP 全栈工程师，薪资 15-20k，提供吃住",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": "15-20k",
+      "skills": [
+        "SQL Server",
+        "T-SQL",
+        "WebAPI",
+        "Cursor",
+        "Claude Code"
+      ],
+      "is_ai_related": false,
+      "summary": "招ERP全栈工程师，制造业务与SQL Server",
+      "url": "https://www.v2ex.com/t/1267326"
+    },
+    {
+      "source_id": "jobs-1267234",
+      "title": "技术大佬看过来，这里有远程工作\r\n高级 Android 开发工程师（音视频 / 播放器方向）\r\n高级前端开发工程师（PWA / Web 播放器方向）\r\n高级 Flutter 开发工程师（多端 / 音视频方向）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "30-40K",
+      "skills": [
+        "Android",
+        "ExoPlayer",
+        "Media3",
+        "IJKPlayer",
+        "Flutter"
+      ],
+      "is_ai_related": false,
+      "summary": "远程招Android/前端/Flutter高级开发",
+      "url": "https://www.v2ex.com/t/1267234"
+    },
+    {
+      "source_id": "remote-1267409",
+      "title": "[远程] 台湾游戏团队招聘产品经理 35k-60k",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "35k-60k",
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "全球远程招游戏产品经理，负责产品规划",
+      "url": "https://www.v2ex.com/t/1267409"
+    },
+    {
+      "source_id": "remote-1267386",
+      "title": "后端工程师（高级/资深 Golang 开发工程师-视频播放方向）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "30-45k",
+      "skills": [
+        "Golang",
+        "Gin",
+        "gRPC",
+        "Kratos",
+        "Go-Zero",
+        "HLS",
+        "DASH",
+        "FFmpeg"
+      ],
+      "is_ai_related": false,
+      "summary": "Golang后端，视频播放链路与CDN优化",
+      "url": "https://www.v2ex.com/t/1267386"
+    },
+    {
+      "source_id": "remote-1267336",
+      "title": "撸了一个极简码农远程工作聚合站—绿魔脚",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "Python",
+        "SQLite"
+      ],
+      "is_ai_related": false,
+      "summary": "分享自建远程工作聚合站，非招聘岗位",
+      "url": "https://www.v2ex.com/t/1267336"
     }
   ]
 }
