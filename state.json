@@ -212,6 +212,7 @@
     "jobs-1267359",
     "jobs-1267467",
     "jobs-1267510",
+    "jobs-1267743",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -269,7 +270,10 @@
     "remote-1266903",
     "remote-1267336",
     "remote-1267386",
-    "remote-1267409"
+    "remote-1267409",
+    "remote-1267519",
+    "remote-1267633",
+    "remote-1267681"
   ],
   "jobs": [
     {
@@ -4710,6 +4714,69 @@
       "is_ai_related": false,
       "summary": "分享自建远程工作聚合站，非招聘岗位",
       "url": "https://www.v2ex.com/t/1267336"
+    },
+    {
+      "source_id": "jobs-1267743",
+      "title": "大佬们帮忙评估下两个公司怎么选",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "对比现公司与offer薪资加班公积金",
+      "url": "https://www.v2ex.com/t/1267743"
+    },
+    {
+      "source_id": "remote-1267681",
+      "title": "远程后端工程师（Golang+高级）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "25-40k",
+      "skills": [
+        "Golang",
+        "微服务",
+        "Gin",
+        "Go-zero",
+        "Kratos",
+        "gRPC",
+        "Protobuf",
+        "MySQL"
+      ],
+      "is_ai_related": false,
+      "summary": "远程Golang高级后端，微服务架构开发",
+      "url": "https://www.v2ex.com/t/1267681"
+    },
+    {
+      "source_id": "remote-1267633",
+      "title": "FANOW 招聘海外社媒发布助理",
+      "company": "FANOW",
+      "city": null,
+      "remote": true,
+      "salary": "40元/小时",
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "远程社媒内容审核发布，每周4-5小时",
+      "url": "https://www.v2ex.com/t/1267633"
+    },
+    {
+      "source_id": "remote-1267519",
+      "title": "AI 短剧工作感兴趣的看这里（全远程办公）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "10-22k",
+      "skills": [
+        "Seedance",
+        "可灵",
+        "剪映",
+        "Premiere",
+        "达芬奇"
+      ],
+      "is_ai_related": true,
+      "summary": "全远程AI短剧制作，分镜视频生成剪辑",
+      "url": "https://www.v2ex.com/t/1267519"
     }
   ]
 }
