@@ -216,6 +216,8 @@
     "jobs-1267829",
     "jobs-1267857",
     "jobs-1267867",
+    "jobs-1267913",
+    "jobs-1267984",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -277,7 +279,8 @@
     "remote-1267519",
     "remote-1267633",
     "remote-1267681",
-    "remote-1267772"
+    "remote-1267772",
+    "remote-1267857"
   ],
   "jobs": [
     {
@@ -4857,6 +4860,53 @@
       "is_ai_related": false,
       "summary": "波峰焊设备控制系统优化，远程项目制",
       "url": "https://www.v2ex.com/t/1267772"
+    },
+    {
+      "source_id": "jobs-1267984",
+      "title": "硬件拓展总监（深圳）",
+      "company": null,
+      "city": "深圳",
+      "remote": true,
+      "salary": "RMB 50-70K/m +回款提成",
+      "skills": [
+        "X"
+      ],
+      "is_ai_related": false,
+      "summary": "深圳硬件品牌BD总监，常驻深圳可远程",
+      "url": "https://www.v2ex.com/t/1267984"
+    },
+    {
+      "source_id": "jobs-1267913",
+      "title": "GenAI engineer",
+      "company": null,
+      "city": "深圳",
+      "remote": false,
+      "salary": "100-120W",
+      "skills": [
+        "GenAI",
+        "AI应用",
+        "风险模型"
+      ],
+      "is_ai_related": true,
+      "summary": "深圳外企GenAI工程师，需金融背景英语流利",
+      "url": "https://www.v2ex.com/t/1267913"
+    },
+    {
+      "source_id": "remote-1267857",
+      "title": "作品美化 Agent 工程师",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "18-35K",
+      "skills": [
+        "HTML",
+        "CSS",
+        "正则",
+        "Agent"
+      ],
+      "is_ai_related": true,
+      "summary": "纯远程Agent工程师，生成作品游玩界面",
+      "url": "https://www.v2ex.com/t/1267857"
     }
   ]
 }
