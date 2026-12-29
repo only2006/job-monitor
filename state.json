@@ -218,6 +218,11 @@
     "jobs-1267867",
     "jobs-1267913",
     "jobs-1267984",
+    "jobs-1268181",
+    "jobs-1268227",
+    "jobs-1268392",
+    "jobs-1268420",
+    "jobs-1268450",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -280,7 +285,9 @@
     "remote-1267633",
     "remote-1267681",
     "remote-1267772",
-    "remote-1267857"
+    "remote-1267857",
+    "remote-1268165",
+    "remote-1268324"
   ],
   "jobs": [
     {
@@ -4907,6 +4914,100 @@
       "is_ai_related": true,
       "summary": "纯远程Agent工程师，生成作品游玩界面",
       "url": "https://www.v2ex.com/t/1267857"
+    },
+    {
+      "source_id": "jobs-1268450",
+      "title": "现在不仅仅有岗位流失，还有岗位固化",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "讨论岗位固化现象及解决思路",
+      "url": "https://www.v2ex.com/t/1268450"
+    },
+    {
+      "source_id": "jobs-1268420",
+      "title": "团队招聘，欢迎投递",
+      "company": null,
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "招聘全干工程师，详情见微信链接",
+      "url": "https://www.v2ex.com/t/1268420"
+    },
+    {
+      "source_id": "jobs-1268392",
+      "title": "合规官",
+      "company": null,
+      "city": "香港",
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "合规官，香港办公",
+      "url": "https://www.v2ex.com/t/1268392"
+    },
+    {
+      "source_id": "jobs-1268227",
+      "title": "全栈工程师",
+      "company": null,
+      "city": "深圳",
+      "remote": false,
+      "salary": "4-8k USD/月",
+      "skills": [],
+      "is_ai_related": true,
+      "summary": "全栈工程师，深圳/香港，AI金融社区",
+      "url": "https://www.v2ex.com/t/1268227"
+    },
+    {
+      "source_id": "jobs-1268181",
+      "title": "渣打银行 广州 & 天津 78 个在招岗位",
+      "company": "渣打银行",
+      "city": "广州",
+      "remote": false,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "渣打银行广州天津78个社招岗位内推",
+      "url": "https://www.v2ex.com/t/1268181"
+    },
+    {
+      "source_id": "remote-1268324",
+      "title": "逆向风控自动化工程师",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "25-40K",
+      "skills": [
+        "Python",
+        "Go",
+        "Node"
+      ],
+      "is_ai_related": false,
+      "summary": "远程逆向风控自动化工程师，25-40K",
+      "url": "https://www.v2ex.com/t/1268324"
+    },
+    {
+      "source_id": "remote-1268165",
+      "title": "Devops 工程师",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "20-40k",
+      "skills": [
+        "K8s",
+        "Terraform",
+        "Helm",
+        "Docker",
+        "CI/CD"
+      ],
+      "is_ai_related": false,
+      "summary": "远程DevOps工程师，20-40k，需海外base",
+      "url": "https://www.v2ex.com/t/1268165"
     }
   ]
 }
