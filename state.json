@@ -223,6 +223,13 @@
     "jobs-1268392",
     "jobs-1268420",
     "jobs-1268450",
+    "jobs-1268472",
+    "jobs-1268506",
+    "jobs-1268551",
+    "jobs-1268557",
+    "jobs-1268620",
+    "jobs-1268711",
+    "jobs-1268715",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -287,7 +294,8 @@
     "remote-1267772",
     "remote-1267857",
     "remote-1268165",
-    "remote-1268324"
+    "remote-1268324",
+    "remote-1268630"
   ],
   "jobs": [
     {
@@ -5008,6 +5016,134 @@
       "is_ai_related": false,
       "summary": "远程DevOps工程师，20-40k，需海外base",
       "url": "https://www.v2ex.com/t/1268165"
+    },
+    {
+      "source_id": "jobs-1268715",
+      "title": "通信反制技术调参-厂家深圳-短期项目招募",
+      "company": null,
+      "city": "深圳",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "AOA",
+        "TDOA"
+      ],
+      "is_ai_related": false,
+      "summary": "深圳无人机反制厂家短期调参，两周",
+      "url": "https://www.v2ex.com/t/1268715"
+    },
+    {
+      "source_id": "jobs-1268711",
+      "title": "[远程兼职｜2500 元/月] QA 测试工程师 / QA Test Engineer（接受实习生）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "2500 元/月",
+      "skills": [
+        "Jira",
+        "SQL",
+        "API 测试",
+        "Postman"
+      ],
+      "is_ai_related": false,
+      "summary": "远程兼职QA测试，AI SaaS产品功能测试",
+      "url": "https://www.v2ex.com/t/1268711"
+    },
+    {
+      "source_id": "jobs-1268620",
+      "title": "[杭州][3-10W/月] 招 AI 应用算法工程师，想找几个技术底子好、平时就喜欢折腾 AI 的人，一起做 AI 短剧",
+      "company": null,
+      "city": "杭州",
+      "remote": false,
+      "salary": "3-10W/月",
+      "skills": [
+        "深度学习",
+        "大模型",
+        "Prompt",
+        "JSON Schema",
+        "ReAct",
+        "Tool Calling",
+        "DAG",
+        "全栈开发"
+      ],
+      "is_ai_related": true,
+      "summary": "杭州AI短剧算法工程师，全栈与模型调优",
+      "url": "https://www.v2ex.com/t/1268620"
+    },
+    {
+      "source_id": "jobs-1268557",
+      "title": "产品数据分析师 远程",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [
+        "Token"
+      ],
+      "is_ai_related": false,
+      "summary": "远程产品数据分析师，埋点与经营分析",
+      "url": "https://www.v2ex.com/t/1268557"
+    },
+    {
+      "source_id": "jobs-1268551",
+      "title": "[东京自研/不硬性要求日语] 年薪最高 1500 万！先端半导体测试设备创业公司诚招「C# 软件工程师」（中/英文即可，签证支持）",
+      "company": null,
+      "city": "东京",
+      "remote": false,
+      "salary": "年薪最高 1500 万日元",
+      "skills": [
+        "C#"
+      ],
+      "is_ai_related": false,
+      "summary": "东京半导体ATE公司招C#软件工程师",
+      "url": "https://www.v2ex.com/t/1268551"
+    },
+    {
+      "source_id": "jobs-1268506",
+      "title": "招聘：\r\nQuant 持牌机构：DevOps 工程师（AWS / Kubernetes）",
+      "company": null,
+      "city": "香港",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "AWS",
+        "Kubernetes",
+        "EKS",
+        "Tekton",
+        "ArgoCD",
+        "Helm",
+        "CloudFront",
+        "Prometheus"
+      ],
+      "is_ai_related": false,
+      "summary": "香港Quant机构DevOps，AWS与K8s运维",
+      "url": "https://www.v2ex.com/t/1268506"
+    },
+    {
+      "source_id": "jobs-1268472",
+      "title": "[大连] 可居家办公|日语招聘专员（赴日 IT 技术人才方向）",
+      "company": null,
+      "city": "大连",
+      "remote": true,
+      "salary": "4-9k",
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "大连日语招聘专员，可居家办公",
+      "url": "https://www.v2ex.com/t/1268472"
+    },
+    {
+      "source_id": "remote-1268630",
+      "title": "全职远程｜8K/月] 海外市场增长专员 / GTM Specialist（AI SaaS）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "8K/月",
+      "skills": [
+        "SEO"
+      ],
+      "is_ai_related": false,
+      "summary": "远程海外市场增长专员，AI SaaS推广",
+      "url": "https://www.v2ex.com/t/1268630"
     }
   ]
 }
