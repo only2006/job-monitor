@@ -230,6 +230,12 @@
     "jobs-1268620",
     "jobs-1268711",
     "jobs-1268715",
+    "jobs-1268805",
+    "jobs-1268823",
+    "jobs-1268850",
+    "jobs-1268887",
+    "jobs-1268947",
+    "jobs-1268968",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -5144,6 +5150,99 @@
       "is_ai_related": false,
       "summary": "远程海外市场增长专员，AI SaaS推广",
       "url": "https://www.v2ex.com/t/1268630"
+    },
+    {
+      "source_id": "jobs-1268968",
+      "title": "AI 全栈开发工程师",
+      "company": "Seazan 世赞",
+      "city": "杭州",
+      "remote": false,
+      "salary": "15-20k",
+      "skills": [],
+      "is_ai_related": true,
+      "summary": "杭州制造业公司招AI全栈研发，3-5年经验",
+      "url": "https://www.v2ex.com/t/1268968"
+    },
+    {
+      "source_id": "jobs-1268947",
+      "title": "在招岗位 141 个（技术、AI 内容、运营方向）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": null,
+      "skills": [],
+      "is_ai_related": false,
+      "summary": "招聘面板汇总141个岗位，含AI短剧、技术、运营",
+      "url": "https://www.v2ex.com/t/1268947"
+    },
+    {
+      "source_id": "jobs-1268887",
+      "title": "AI 内容生成专员（视频剪辑）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "8-20K",
+      "skills": [
+        "剪映",
+        "Prompt"
+      ],
+      "is_ai_related": true,
+      "summary": "远程AI视频剪辑，用AI生图与提示词产出素材",
+      "url": "https://www.v2ex.com/t/1268887"
+    },
+    {
+      "source_id": "jobs-1268850",
+      "title": "软件开发工程师（系统架构/全栈）",
+      "company": "成都国企科技公司",
+      "city": "成都",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "数字孪生",
+        "GIS",
+        "CIM",
+        "物联网",
+        "数据中台"
+      ],
+      "is_ai_related": true,
+      "summary": "成都国企智慧城市方向招3名软件开发工程师",
+      "url": "https://www.v2ex.com/t/1268850"
+    },
+    {
+      "source_id": "jobs-1268823",
+      "title": "BD Director, Partnerships｜AI 客户合作总监",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "50-70K/m",
+      "skills": [
+        "X",
+        "GTM"
+      ],
+      "is_ai_related": false,
+      "summary": "远程AI客户合作总监，拓展全球AI公司商务合作",
+      "url": "https://www.v2ex.com/t/1268823"
+    },
+    {
+      "source_id": "jobs-1268805",
+      "title": "高级算法工程师",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "30-60K",
+      "skills": [
+        "Python",
+        "C++",
+        "Go",
+        "Hadoop",
+        "Spark",
+        "TensorFlow",
+        "PyTorch",
+        "LLM"
+      ],
+      "is_ai_related": true,
+      "summary": "远程搜索推荐广告算法，模型训练与A/B实验",
+      "url": "https://www.v2ex.com/t/1268805"
     }
   ]
 }
