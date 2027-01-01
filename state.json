@@ -236,6 +236,8 @@
     "jobs-1268887",
     "jobs-1268947",
     "jobs-1268968",
+    "jobs-1269031",
+    "jobs-1269054",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -301,7 +303,9 @@
     "remote-1267857",
     "remote-1268165",
     "remote-1268324",
-    "remote-1268630"
+    "remote-1268630",
+    "remote-1268711",
+    "remote-1268887"
   ],
   "jobs": [
     {
@@ -5243,6 +5247,74 @@
       "is_ai_related": true,
       "summary": "远程搜索推荐广告算法，模型训练与A/B实验",
       "url": "https://www.v2ex.com/t/1268805"
+    },
+    {
+      "source_id": "jobs-1269054",
+      "title": "[上海] 外企 Kong｜2026 最后一天：圣诞市集、年度小结，和 2027 想认识的 AI Gateway 工程师 (OpenResty/Rust/Lua/ Linux )",
+      "company": "Kong",
+      "city": "上海",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "OpenResty",
+        "Rust",
+        "Lua",
+        "Linux"
+      ],
+      "is_ai_related": true,
+      "summary": "上海外企Kong招AI Gateway工程师",
+      "url": "https://www.v2ex.com/t/1269054"
+    },
+    {
+      "source_id": "jobs-1269031",
+      "title": "全栈技术专家（成都）-优先找有产品 & 经营思维、会用好 AI 放大能力的技术人，技术功底达标即可，AI 可以补齐经验短板；优先后端出身、做过 ToC 业务、懂数据 / Agent，40 岁以内（88 年及之后）",
+      "company": null,
+      "city": "成都",
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "Go",
+        "Java",
+        "Python",
+        "RN",
+        "Web",
+        "Agent"
+      ],
+      "is_ai_related": true,
+      "summary": "成都全栈技术专家，AI原生，负责架构与AI工具链",
+      "url": "https://www.v2ex.com/t/1269031"
+    },
+    {
+      "source_id": "remote-1268887",
+      "title": "ai 视频制作大量要人了，纯线上办公\r\nAI 内容生成专员（视频剪辑）8-20k\r\nAI 内容编辑（AI 短剧生成师/ 画面生成方向）15-18k\r\nAI 短剧制作 8-22k",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "8-22k",
+      "skills": [
+        "剪映",
+        "Prompt"
+      ],
+      "is_ai_related": true,
+      "summary": "远程AI视频剪辑与短剧画面生成，8-22k",
+      "url": "https://www.v2ex.com/t/1268887"
+    },
+    {
+      "source_id": "remote-1268711",
+      "title": "[远程兼职｜2500 元/月] QA 测试工程师 / QA Test Engineer（接受实习生）",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "2500 元/月",
+      "skills": [
+        "Jira",
+        "SQL",
+        "API",
+        "Postman"
+      ],
+      "is_ai_related": false,
+      "summary": "远程兼职QA测试，2500元/月，接受实习生",
+      "url": "https://www.v2ex.com/t/1268711"
     }
   ]
 }
