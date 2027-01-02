@@ -238,6 +238,7 @@
     "jobs-1268968",
     "jobs-1269031",
     "jobs-1269054",
+    "jobs-1269343",
     "remote-1252471",
     "remote-1252654",
     "remote-1253022",
@@ -305,7 +306,8 @@
     "remote-1268324",
     "remote-1268630",
     "remote-1268711",
-    "remote-1268887"
+    "remote-1268887",
+    "remote-1269283"
   ],
   "jobs": [
     {
@@ -5315,6 +5317,43 @@
       "is_ai_related": false,
       "summary": "远程兼职QA测试，2500元/月，接受实习生",
       "url": "https://www.v2ex.com/t/1268711"
+    },
+    {
+      "source_id": "jobs-1269343",
+      "title": "Founding Mobile AI Agent Engineer (phone-cli, AI agent phone control)",
+      "company": "Lusor",
+      "city": null,
+      "remote": false,
+      "salary": null,
+      "skills": [
+        "Rust",
+        "TypeScript",
+        "Python",
+        "MCP",
+        "iOS",
+        "Android",
+        "adb",
+        "WDA"
+      ],
+      "is_ai_related": true,
+      "summary": "开源手机控制工具链，AI Agent 控制真机",
+      "url": "https://www.v2ex.com/t/1269343"
+    },
+    {
+      "source_id": "remote-1269283",
+      "title": "[可远程] 产品经理（类闲鱼电商规划/原型精进优化） - 15K/月",
+      "company": null,
+      "city": null,
+      "remote": true,
+      "salary": "15K/月",
+      "skills": [
+        "Figma",
+        "Axure",
+        "Notion"
+      ],
+      "is_ai_related": false,
+      "summary": "类闲鱼电商平台产品经理，全职远程",
+      "url": "https://www.v2ex.com/t/1269283"
     }
   ]
 }
